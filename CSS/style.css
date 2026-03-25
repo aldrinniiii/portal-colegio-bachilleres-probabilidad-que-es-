@@ -1,0 +1,45 @@
+.Hobbies{
+    color: darkblue;
+    font-size:2er;
+    font-family: cursive;
+}
+
+.Habilidades{
+    color: darkcyan;
+    font-size: 2er;
+    font-family: sans-serif;
+    
+    
+}
+
+.a{
+    text-align: right;
+    border: dashed;
+    border-color: aqua;
+}
+.b{
+    text-align: left;
+    border: double;
+    border-color:coral;
+}
+.c{
+    text-align: right;
+    border: solid;
+    border-color:crimson;
+    border-radius: 10px;
+}
+.d{
+    text-align: left;
+    border: solid;
+    border-color:salmon;
+}
+.e{
+    text-align: right;
+    border:outset;
+    border-color:deeppink;
+}
+.f{
+    text-align: left;
+    border:dotted;
+    border-color:cadetblue;
+}
